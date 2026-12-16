@@ -1,25 +1,41 @@
-<p align="center"><img src="Packaging/Logo.png" width="112" alt="FloatingTasks"></p>
-<h1 align="center">FloatingTasks · 任务看板</h1>
-<p align="center">随手记下下一步，切回项目时知道从哪里继续。</p>
+<p align="center"><img src="Packaging/Logo.png" width="84" alt="FloatingTasks"></p>
+<h1 align="center">FloatingTasks · 悬浮任务看板</h1>
+<p align="center">把正在做的事留在 Mac 桌面上。切回项目时，一眼就知道下一步做什么。</p>
+<p align="center"><a href="https://github.com/Doming-li/FloatingTasks/releases/latest"><strong>下载 Mac 版</strong></a>　·　macOS 14+　·　Apple 芯片与 Intel　·　无需注册</p>
 
-一款用 SwiftUI 和 AppKit 编写的 macOS 悬浮任务看板。支持 Apple 芯片和 Intel Mac，最低系统版本为 macOS 14。无需注册账号。
+<table>
+<tr>
+<td width="54%" align="center" valign="top">
+<strong>完整看板 · 记下下一步</strong><br><br>
+<img src="docs/screenshots/board.png" width="370" alt="完整看板，正在发布新版下载页，下一步检查手机端排版，下方还有四项待办">
+</td>
+<td width="46%" align="center" valign="top">
+<strong>统计浮窗 · 看一眼进度</strong><br><br>
+<img src="docs/screenshots/summary.png" width="262" alt="统计浮窗，紧急 2 项，其他待办和进行中 3 项，已完成 2 项">
+<br><br>
+<strong>任务列表 · 切换手头的事</strong><br><br>
+<img src="docs/screenshots/list.png" width="314" alt="任务列表，五项未完成任务，可直接开始或完成">
+</td>
+</tr>
+</table>
 
-## 快速开始
+## 一件任务，三种看法
 
-在仓库的 **Releases** 下载 macOS ZIP，解压后把「任务看板.app」拖进「应用程序」。体验版仅做了本地签名，未经 Apple 公证。请确认文件来源并阅读 [Apple 的安全提示](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)。
+写完下载页文案，临时要去确认发布邮件？先在「做到哪了」里写下「下一步检查手机端排版」，再切换任务。回来时，看板会把这行备注放在任务标题下面。
 
-1. 按 **Control + Option + N** 快速记录，选择普通或紧急，回车添加。
-2. 点任务标题记录进度、设置提醒或关联对话。提醒需要应用保持运行。
-3. 用右上角箭头在完整看板、任务列表和统计浮窗间切换。点数字可筛选任务。
-4. 点勾结束任务。误操作可撤销，也可以在已完成列表恢复待办。
+- **完整看板**　点标题记录进度、设置提醒或关联 GPT 对话。点图钉让看板保持在其他窗口上方。
+- **任务列表**　点 ▶ 开始另一件事，原任务会暂停。点 ✓ 标记完成，误点后可以撤销，或到「已完成」里恢复。
+- **统计浮窗**　🔴 紧急、🟡 其余待办和进行中、🔵 已完成。每件事只计一次，点数字就能查看对应任务。
 
-| 浮窗颜色 | 统计范围 |
-| --- | --- |
-| 🔴 紧急 | 标记为紧急的未完成任务 |
-| 🟡 待办及进行中 | 其余未完成任务 |
-| 🔵 已完成 | 全部已完成任务 |
+用右上角的箭头逐级收起或展开。上图中有 5 项未完成，其中 1 项正在做，另外 4 项在待办列表里。
 
-点击 × 隐藏窗口，点击菜单栏图标重新显示。按 Command + 0 把窗口移回屏幕中央。
+## 开始使用
+
+1. 打开 [最新版下载页](https://github.com/Doming-li/FloatingTasks/releases/latest)，在 **Assets** 中选择名称含 macOS 的 ZIP。解压后把「任务看板.app」拖到「应用程序」。
+2. 按 **Control + Option + N**，输入任务名，选「普通」或「紧急」，回车保存。
+3. 点 × 可隐藏看板，提醒仍会生效。点菜单栏图标重新显示，按 **Command + 0** 把窗口移回屏幕中央。退出应用后提醒会暂停。
+
+体验版仅做了本地签名，未经 Apple 公证。请确认文件来源并阅读 [Apple 的安全提示](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)。
 
 ## 数据和隐私
 
