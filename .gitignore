@@ -1,0 +1,9 @@
+.DS_Store
+*.app/
+GPT下载/
+*.zip
+*.bak
+board.json
+*.sqlite*
+.env*
+.build/
